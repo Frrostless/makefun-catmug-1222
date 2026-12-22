@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 # Which entered version of the artwork this commit carries.
-ARTWORK_VERSION = "v2 grey cat reading the paper, obviously"
+ARTWORK_VERSION = "v3 tuxedo cat, paws up, one drop of coffee"
 
 # Every PNG file begins with this fixed eight-byte signature.
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
